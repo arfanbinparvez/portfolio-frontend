@@ -220,6 +220,34 @@ export default function App() {
 
           <div className="project-grid">
             <div className="project-card">
+              <div className="project-file">/projects/school-record-system</div>
+              <h3>Offline School Record Management System</h3>
+              <p className="project-problem"><span>problem:</span> manual paper registers are prone to calculation errors, physical damage, and slow administrative workflows.</p>
+              <p className="project-desc">
+                Developed an offline Windows app by bundling a React UI, Spring Boot API, and a PostgreSQL server into an Electron installer.
+                Architected a 22-table PostgreSQL schema with Flyway migrations and precise numeric types to eliminate financial data drift.
+                Secured the system using Spring Security RBAC and built an encrypted backup system validated against abrupt power termination.
+              </p>
+              <div className="tech-chips">
+                <span className="chip">React</span><span className="chip">Spring Boot</span><span className="chip">Electron</span><span className="chip">PostgreSQL</span><span className="chip">Spring Security</span><span className="chip">Flyway</span>
+              </div>
+            </div>
+
+            <div className="project-card">
+              <div className="project-file">/projects/banking-management-system</div>
+              <h3>Small Banking Management System</h3>
+              <p className="project-problem"><span>problem:</span> banking operations require secure account access, accurate monetary calculations, and reliable transaction processing, especially when multiple operations occur concurrently.</p>
+              <p className="project-desc">
+                Developed a RESTful banking backend using Java 21 and Spring Boot, supporting user registration, JWT authentication, account management, deposits, withdrawals, and fund transfers.
+                Implemented ownership-based authorization, BCrypt password hashing, and role-based access control to protect customer accounts.
+                Ensured financial accuracy using BigDecimal, transactional operations, and database-level audit protection, with PostgreSQL, Flyway migrations, Docker Compose, and automated tests covering transaction safety and concurrent withdrawals.
+              </p>
+              <div className="tech-chips">
+                <span className="chip">Java 21</span><span className="chip">Spring Boot</span><span className="chip">Spring Security</span><span className="chip">PostgreSQL</span><span className="chip">JWT</span><span className="chip">Flyway</span><span className="chip">Docker</span><span className="chip">JUnit 5</span>
+              </div>
+            </div>
+
+            <div className="project-card">
               <div className="project-file">/projects/currency-converter</div>
               <h3>Real-Time Currency Converter</h3>
               <p className="project-problem"><span>problem:</span> exchange rates drift constantly; hardcoded values go stale within hours.</p>
