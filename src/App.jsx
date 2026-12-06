@@ -168,9 +168,12 @@ export default function App() {
           </div>
           <h2 style={{ marginBottom: 18 }}>About</h2>
           <p className="about-text">
-            I'm a recent computer Science graduate with a strong foundation in software engineering built through comprehensive academic coursework and internship experiences. 
-            Proficient in{' '} <strong>Java, SQL, and Web technologies</strong>, with hands-on experience designing APIs and modeling data through self-aligned independent projects.  
-            Eager to leverage both academic knowledge and technical skills in a full-time Software Engineering role.
+            I'm a Computer Science Engineering graduate with hands-on experience in{' '}
+            <strong>Java, MySQL, REST APIs, Node.js and Solidity</strong>, built through internships and a handful
+            of self-directed projects. Through my experiences, I gravitated toward the backend development, focusing on modeling data,
+            designing APIs, and reasoning about how a system behaves under real use rather than just in a demo.
+            I'm now looking for a backend engineering role where I can go deeper on that side of the stack, while also staying 
+            open to full-stack opportunities that let me contribute across the board.
           </p>
         </section>
 
@@ -216,21 +219,6 @@ export default function App() {
           <h2 style={{ marginBottom: 22 }}>Projects</h2>
 
           <div className="project-grid">
-            <div className="project-card">
-              <div className="project-file">/projects/school-record-system</div>
-                  <h3>Offline School Record Management System</h3>
-                  <p className="project-problem"><span>problem:</span> manual paper registers are prone to calculation errors, physical damage, and slow administrative workflows.</p>
-                  <p className="project-desc">
-                    Developed an offline Windows app by bundling a React UI, Spring Boot API, and a PostgreSQL server into an Electron installer. 
-                    Architected a 22-table PostgreSQL schema with Flyway migrations and precise numeric types to eliminate financial data drift. 
-                    Secured the system using Spring Security RBAC and built an encrypted backup system validated against abrupt power termination.
-                </p>
-                <div className="tech-chips">
-                  <span className="chip">React</span><span className="chip">Spring Boot</span><span className="chip">Electron</span><span className="chip">PostgreSQL</span><span className="chip">Spring Security</span><span className="chip">Flyway</span>
-                </div>
-            </div>
-
-            
             <div className="project-card">
               <div className="project-file">/projects/currency-converter</div>
               <h3>Real-Time Currency Converter</h3>
