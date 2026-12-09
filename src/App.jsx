@@ -190,11 +190,10 @@ export default function App() {
               <div className="exp-role">Summer Intern</div>
               <div className="exp-company">Attractive Mediaz</div>
               <ul className="exp-bullets">
-                <li>Gained hands-on exposure to full-stack web development by collaborating with a team on a clinic appointment booking system built with React, Node.js, Express, and SQL.</li>
-                <li>Learned the fundamentals of REST API implementation, frontend-backend integration, and version control using Git through structured code walkthroughs and direct mentor guidance.</li>
-                <li>Supported team development by assisting with basic testing and debugging, gaining a foundational understanding of the software development lifecycle (SDLC).</li>
-                <li>Participated in pair programming and team discussions to learn how clinic workflows, such as slot creation and double-booking prevention, translate into backend logic and API contracts.</li>
-              </ul>
+                <li>Gained hands-on full-stack development experience during my internship, culminating in building a web app using React for frontend screens and Node.js + Express for backend.</li>
+                <li>Learned REST APIs, frontend-backend integration, and Git version control through mentor-guided code walkthroughs, pair programming, and team discussions.</li>
+                <li>• Assisted with basic testing and debugging in a collaborative team environment while developing a foundational understanding of the software development lifecycle.</li>
+\              </ul>
             </div>
           </div>
 
@@ -219,6 +218,21 @@ export default function App() {
           <h2 style={{ marginBottom: 22 }}>Projects</h2>
 
           <div className="project-grid">
+
+              <div className="project-card">
+              <div className="project-file">/projects/banking-management-system</div>
+              <h3>Small Banking Management System</h3>
+              <p className="project-problem"><span>problem:</span> banking operations require secure account access, accurate monetary calculations, and reliable transaction processing, especially when multiple operations occur concurrently.</p>
+              <p className="project-desc">
+                Developed a RESTful banking backend using Java 21 and Spring Boot, supporting user registration, JWT authentication, account management, deposits, withdrawals, and fund transfers.
+                Implemented ownership-based authorization, BCrypt password hashing, and role-based access control to protect customer accounts.
+                Ensured financial accuracy using BigDecimal, transactional operations, and database-level audit protection, with PostgreSQL, Flyway migrations, Docker Compose, and automated tests covering transaction safety and concurrent withdrawals.
+              </p>
+              <div className="tech-chips">
+                <span className="chip">Java 21</span><span className="chip">Spring Boot</span><span className="chip">Spring Security</span><span className="chip">PostgreSQL</span><span className="chip">JWT</span><span className="chip">Flyway</span><span className="chip">Docker</span><span className="chip">JUnit 5</span>
+              </div>
+            </div>
+
             <div className="project-card">
               <div className="project-file">/projects/school-record-system</div>
               <h3>Offline School Record Management System</h3>
@@ -230,20 +244,6 @@ export default function App() {
               </p>
               <div className="tech-chips">
                 <span className="chip">React</span><span className="chip">Spring Boot</span><span className="chip">Electron</span><span className="chip">PostgreSQL</span><span className="chip">Spring Security</span><span className="chip">Flyway</span>
-              </div>
-            </div>
-
-            <div className="project-card">
-              <div className="project-file">/projects/banking-management-system</div>
-              <h3>Small Banking Management System</h3>
-              <p className="project-problem"><span>problem:</span> banking operations require secure account access, accurate monetary calculations, and reliable transaction processing, especially when multiple operations occur concurrently.</p>
-              <p className="project-desc">
-                Developed a RESTful banking backend using Java 21 and Spring Boot, supporting user registration, JWT authentication, account management, deposits, withdrawals, and fund transfers.
-                Implemented ownership-based authorization, BCrypt password hashing, and role-based access control to protect customer accounts.
-                Ensured financial accuracy using BigDecimal, transactional operations, and database-level audit protection, with PostgreSQL, Flyway migrations, Docker Compose, and automated tests covering transaction safety and concurrent withdrawals.
-              </p>
-              <div className="tech-chips">
-                <span className="chip">Java 21</span><span className="chip">Spring Boot</span><span className="chip">Spring Security</span><span className="chip">PostgreSQL</span><span className="chip">JWT</span><span className="chip">Flyway</span><span className="chip">Docker</span><span className="chip">JUnit 5</span>
               </div>
             </div>
 
@@ -287,21 +287,6 @@ export default function App() {
               </p>
               <div className="tech-chips">
                 <span className="chip">Solidity</span><span className="chip">ERC-721A</span><span className="chip">ERC-20</span>
-              </div>
-            </div>
-            
-            <div className="project-card">
-              <div className="project-file">/projects/clinic-appointment-system</div>
-              <h3>Clinic Appointment Booking </h3>
-              <p className="project-problem"><span>problem:</span> manual scheduling leads to double-bookings and missed patient follow-ups.</p>
-              <p className="project-desc">
-                As part of a collaborative development team during my internship at Attractive Mediaz, I supported the 
-                development of a live clinic scheduling system built with Node.js and Express.                
-                 I worked closely with the team to set up event-driven email and SMS notifications, 
-                 gaining hands-on exposure to production-level backend integration and workflows.
-              </p>
-              <div className="tech-chips">
-                <span className="chip">Node.js</span><span className="chip">Express</span><span className="chip">MySQL</span><span className="chip">REST API</span>
               </div>
             </div>
           </div>
