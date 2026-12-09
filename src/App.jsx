@@ -169,7 +169,7 @@ export default function App() {
           <h2 style={{ marginBottom: 18 }}>About</h2>
           <p className="about-text">
             I'm a Computer Science Engineering graduate with hands-on experience in{' '}
-            <strong>Java, MySQL, REST APIs, Node.js and Solidity</strong>, built through internships and a handful
+            <strong>Java, SQL, REST APIs, Node.js and Solidity</strong>, built through internships and a handful
             of self-directed projects. Through my experiences, I gravitated toward the backend development, focusing on modeling data,
             designing APIs, and reasoning about how a system behaves under real use rather than just in a demo.
             I'm now looking for a backend engineering role where I can go deeper on that side of the stack, while also staying 
@@ -192,7 +192,7 @@ export default function App() {
               <ul className="exp-bullets">
                 <li>Gained hands-on full-stack development experience during my internship, culminating in building a web app using React for frontend screens and Node.js + Express for backend.</li>
                 <li>Learned REST APIs, frontend-backend integration, and Git version control through mentor-guided code walkthroughs, pair programming, and team discussions.</li>
-                <li>• Assisted with basic testing and debugging in a collaborative team environment while developing a foundational understanding of the software development lifecycle.</li>
+                <li>Assisted with basic testing and debugging in a collaborative team environment while developing a foundational understanding of the software development lifecycle.</li>
               </ul>
             </div>
           </div>
