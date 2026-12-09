@@ -127,7 +127,7 @@ export default function App() {
             <div className="hero-meta">
               <a href="https://github.com/arfanbinparvez" target="_blank" rel="noreferrer">github.com/arfanbinparvez</a>
               <a href="https://linkedin.com/in/arfanbinparvez" target="_blank" rel="noreferrer">linkedin.com/in/arfanbinparvez</a>
-              <span>Mohali, India</span>
+              <span>Basohli, J&K, India</span>
             </div>
           </div>
 
