@@ -193,7 +193,7 @@ export default function App() {
                 <li>Gained hands-on full-stack development experience during my internship, culminating in building a web app using React for frontend screens and Node.js + Express for backend.</li>
                 <li>Learned REST APIs, frontend-backend integration, and Git version control through mentor-guided code walkthroughs, pair programming, and team discussions.</li>
                 <li>• Assisted with basic testing and debugging in a collaborative team environment while developing a foundational understanding of the software development lifecycle.</li>
-\              </ul>
+              </ul>
             </div>
           </div>
 
